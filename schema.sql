@@ -1,4 +1,3 @@
--- Create Customers Table
 CREATE TABLE customers (
     customer_id INT PRIMARY KEY,
     name VARCHAR(50),
@@ -13,8 +12,6 @@ INSERT INTO customers VALUES
 (4, 'David', 'Houston', '2023-04-25'),
 (5, 'Emma', 'Phoenix', '2023-05-30');
 
-
--- Create Products Table
 CREATE TABLE products (
     product_id INT PRIMARY KEY,
     product_name VARCHAR(50),
@@ -29,8 +26,6 @@ INSERT INTO products VALUES
 (104, 'Shoes', 'Fashion', 150),
 (105, 'Watch', 'Fashion', 200);
 
-
--- Create Orders Table
 CREATE TABLE orders (
     order_id INT PRIMARY KEY,
     customer_id INT,
@@ -45,8 +40,6 @@ INSERT INTO orders VALUES
 (1004, 3, '2023-06-15'),
 (1005, 4, '2023-06-20');
 
-
--- Create Order Items Table
 CREATE TABLE order_items (
     order_item_id INT PRIMARY KEY,
     order_id INT,
